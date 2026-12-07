@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Drag and Drop — версія 3</title><style>body { font-family: Arial; margin: 20px; } .shape { position: absolute; width: 100px; height: 100px; cursor: grab; touch-action: none; } #a { left: 30px; top: 120px; background: red; } #b { left: 160px; top: 120px; background: green; } #c { left: 290px; top: 120px; background: blue; } #a { background: rgba(255,0,0,0.5); } #b { background: rgba(0,180,0,0.5); border-radius: 50%; } #c { background: rgba(0,0,255,0.5); clip-path: polygon(50% 0,100% 100%,0 100%); }</style></head>
+<body><h2>Переміщення об'єктів</h2><p>Перетягніть фігури мишкою.</p>
+<div class="shape" id="a"></div><div class="shape" id="b"></div><div class="shape" id="c"></div>
+<script>
+let obj = null, dx = 0, dy = 0;
+document.querySelectorAll('.shape').forEach(shape => {
+  shape.addEventListener('pointerdown', e => {
+    obj = shape; dx = e.clientX - shape.offsetLeft; dy = e.clientY - shape.offsetTop;
+    shape.setPointerCapture(e.pointerId);
+  });
+});
+document.addEventListener('pointermove', e => {
+  if (!obj) return;
+  let x = e.clientX - dx; let y = e.clientY - dy; x = Math.max(0, Math.min(x, innerWidth - obj.offsetWidth)); y = Math.max(0, Math.min(y, innerHeight - obj.offsetHeight));
+  obj.style.left = x + 'px'; obj.style.top = y + 'px';
+});
+document.addEventListener('pointerup', () => obj = null);
+document.addEventListener('pointercancel', () => obj = null);
+
+</script></body></html>
