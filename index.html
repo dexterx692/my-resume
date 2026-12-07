@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <title>Резюме Гребенюк Євгеній Романович</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="Img/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 24px 16px;
+            min-height: 100vh;
+            font-family: "Roboto Flex", Arial, sans-serif;
+            font-size: 15px;
+            line-height: 1.4;
+            color: #181a1a;
+            background: #26312d url("Img/background.png") center / cover no-repeat fixed;
+        }
+        .resume {
+            max-width: 980px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: row-reverse;
+            background: #ffffff;
+        }
+        .main-content {
+            flex: 1;
+            min-width: 0;
+            padding: 26px 30px;
+        }
+        .sidebar {
+            width: 280px;
+            flex-shrink: 0;
+            padding: 20px;
+            background: #d1d3d3;
+            overflow-wrap: anywhere;
+        }
+        .sidebar img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+        h1 {
+            font-size: 30px;
+            line-height: 1.2;
+            margin: 12px 0 18px;
+        }
+        h2 {
+            font-size: 20px;
+            margin: 18px 0 10px;
+        }
+        h3 {
+            font-size: 16px;
+            margin: 12px 0 8px;
+        }
+        p {
+            margin: 8px 0;
+        }
+        ul, ol {
+            margin: 8px 0 14px;
+            padding-left: 24px;
+        }
+        .role {
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+        }
+        .role::before, .role::after {
+            content: "";
+            width: 15px;
+            height: 2px;
+            background: #777e7b;
+        }
+        a {
+            color: #244b70;
+        }
+        /* Стриманий геометричний орнамент праворуч. */
+        .main-content {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            background: #fff;
+        }
+        .main-content::before {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            inset: 0;
+            pointer-events: none;
+            background-image:
+                repeating-linear-gradient(45deg, transparent 0 24px, #607769 24px 25px, transparent 25px 49px),
+                repeating-linear-gradient(-45deg, transparent 0 24px, #607769 24px 25px, transparent 25px 49px);
+            opacity: 0.15;
+            mask-image: linear-gradient(115deg, transparent 28%, #0000 40%, #000 100%);
+        }
+        .main-content::after {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            right: -104px;
+            bottom: -115px;
+            width: 300px;
+            height: 300px;
+            border: 1px solid #9caea0;
+            outline: 1px solid #bac7bc;
+            outline-offset: 12px;
+            box-shadow: inset 0 0 0 12px #ffffff, inset 0 0 0 13px #acbcb0;
+            transform: rotate(45deg);
+            opacity: 0.46;
+            pointer-events: none;
+        }
+        .main-content h2:not(.role) {
+            padding-bottom: 4px;
+            border-bottom: 1px solid #d9e0da;
+            max-width: 420px;
+        }
+        .role::before, .role::after {
+            background: #677b6e;
+        }
+        @media (max-width: 700px) {
+            body {
+                padding: 12px;
+            }
+            .resume {
+                flex-direction: column-reverse;
+            }
+            .sidebar {
+                width: 100%;
+            }
+            .sidebar img {
+                max-width: 240px;
+            }
+            .main-content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume">
+        <div class="main-content">
+            <h2 class="role">Майбутній програміст</h2>
+            <h1>Гребенюк Євгеній Романович</h1>
+            <p>Студент групи КН-25. Навчаюся за спеціальністю
+            «Комп'ютерні науки». Цікавлюся програмуванням
+            та комп'ютерними технологіями.</p>
+            <h2>Проєкти:</h2>
+            <ol>
+                <li>Програми мовою Pascal [Pascal]</li>
+                <li>Програми мовою Python [Python]</li>
+                <li>Створення вебсторінок HTML [HTML]</li>
+            </ol>
+            <h2>Досвід роботи:</h2>
+            <ul>
+                <li>Навчальні проєкти</li>
+                <li>Створення програм</li>
+                <li>Робота з комп'ютерними мережами</li>
+                <li>Створення креслень в AutoCAD</li>
+            </ul>
+            <h2>Освіта:</h2>
+            <h3>Смілянський технологічний фаховий коледж</h3>
+            <p>Фаховий молодший бакалавр з комп'ютерних наук (навчаюся)</p>
+            <p>Навчання триває | Україна</p>
+        </div>
+        <div class="sidebar">
+            <img src="Img/my-photo.jpg" alt="Моя фотографія" width="370">
+            <h2>Контакти:</h2>
+            <p>Телефон: <a href="tel:+380962446544">+38 096 244 65 44</a></p>
+            <p>Email: <a href="mailto:evgenplay835@gmail.com">evgenplay835@gmail.com</a></p>
+            <h2>Tech Skills:</h2>
+            <ul>
+                <li>HTML</li>
+                <li>Pascal</li>
+                <li>Python</li>
+                <li>AutoCAD</li>
+            </ul>
+            <h2>Soft Skills:</h2>
+            <ul>
+                <li>Відповідальність</li>
+                <li>Робота в команді</li>
+                <li>Самонавчання</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
